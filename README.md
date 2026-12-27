@@ -4,7 +4,7 @@ Site estático e responsivo, em português, feito com HTML, CSS e JavaScript pur
 
 ## Estrutura
 
-- `index.html`: conteúdo, menu inicial com links e descrições de cada área, tutorial, produtos, história, seção Pix após “Obrigado 2026” com menu, chave copiável e ajuda, serviços, balanço de 2026 e contato.
+- `index.html`: conteúdo, menu inicial com links e descrições de cada área, cartão “Minha mãe” em “Conheça cada parte”, tutorial, produtos, história, seção Pix após “Obrigado 2026” com menu, chave copiável e ajuda, serviços, balanço de 2026 e contato.
 - `styles.css`: layout responsivo, paleta vibrante e palavras-chave piscando.
 - `script.js`: menu do celular, ano automático no rodapé, botão para copiar a chave Pix, cópia do link da página e abertura da descrição “empresa da minha mãe”.
 - `assets/fotos/`: 11 imagens locais, sem dependências externas.

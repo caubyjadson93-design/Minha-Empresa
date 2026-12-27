@@ -71,32 +71,64 @@ if (copyEmpresaButton && copyEmpresaStatus) {
 
 const empresaButton = document.querySelector('#abrir-empresa-mae');
 const empresaDialog = document.querySelector('#empresa-mae-dialog');
+const empresaBackdrop = document.querySelector('#empresa-mae-backdrop');
+const empresaCloseButton = empresaDialog ? empresaDialog.querySelector('.dialog-close') : null;
 
 function openEmpresaDialog() {
+  if (!empresaDialog || empresaDialog.hasAttribute('open')) return;
+
   if (toggle && menu) {
     menu.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
   }
+
   if (typeof empresaDialog.showModal === 'function') {
-    empresaDialog.showModal();
-  } else {
-    empresaDialog.setAttribute('open', '');
+    try {
+      empresaDialog.showModal();
+      return;
+    } catch (error) {
+      // Usa o modo alternativo se o navegador bloquear a janela modal.
+    }
   }
+
+  empresaDialog.classList.add('fallback-open');
+  empresaDialog.setAttribute('open', '');
+  if (empresaBackdrop) empresaBackdrop.hidden = false;
+  document.body.classList.add('empresa-fallback-open');
+  if (empresaCloseButton) empresaCloseButton.focus();
 }
 
 function closeEmpresaDialog() {
-  if (typeof empresaDialog.close === 'function') {
-    empresaDialog.close();
+  if (!empresaDialog) return;
+
+  if (typeof empresaDialog.close === 'function' && empresaDialog.hasAttribute('open')) {
+    try {
+      empresaDialog.close();
+    } catch (error) {
+      empresaDialog.removeAttribute('open');
+    }
   } else {
     empresaDialog.removeAttribute('open');
   }
+
+  empresaDialog.classList.remove('fallback-open');
+  if (empresaBackdrop) empresaBackdrop.hidden = true;
+  document.body.classList.remove('empresa-fallback-open');
+  if (empresaButton) empresaButton.focus();
 }
 
 if (empresaButton && empresaDialog) {
   empresaButton.addEventListener('click', openEmpresaDialog);
-  empresaDialog.querySelector('.dialog-close').addEventListener('click', closeEmpresaDialog);
+  if (empresaCloseButton) empresaCloseButton.addEventListener('click', closeEmpresaDialog);
   empresaDialog.addEventListener('click', (event) => {
     if (event.target === empresaDialog) {
+      closeEmpresaDialog();
+    }
+  });
+  if (empresaBackdrop) empresaBackdrop.addEventListener('click', closeEmpresaDialog);
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && empresaDialog.classList.contains('fallback-open')) {
+      event.preventDefault();
       closeEmpresaDialog();
     }
   });
