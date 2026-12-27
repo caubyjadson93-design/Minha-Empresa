@@ -57,30 +57,30 @@ nav a:hover, nav a:focus { opacity: 1; color: var(--yellow); text-decoration: un
 .site-map-grid strong { color: var(--navy); line-height: 1.25; }
 .site-map-grid span { color: var(--muted); font-size: .85rem; line-height: 1.35; }
 
-/* Destaque do item Obrigado 2026 nos menus. */
+/* Destaque verde do item Obrigado 2026 nos menus. */
 nav a.destaque-menu,
 .site-map-grid a.destaque-menu {
-  background: var(--yellow);
-  color: var(--navy);
+  background: var(--green);
+  color: var(--white);
   font-weight: 800;
   border-radius: 8px;
-  box-shadow: 0 0 0 3px rgba(255, 209, 102, .35);
+  box-shadow: 0 0 0 3px rgba(35, 130, 90, .22);
 }
 nav a.destaque-menu { padding: 8px 12px; }
 .site-map-grid a.destaque-menu {
-  border-color: var(--red);
-  border-top-color: var(--red);
-  background: var(--yellow);
+  border-color: var(--green);
+  border-top-color: var(--green);
+  background: var(--green);
 }
-.site-map-grid a.destaque-menu span { color: var(--navy); font-weight: 700; }
+.site-map-grid a.destaque-menu span { color: var(--white); font-weight: 700; }
 nav a.destaque-menu:hover,
 nav a.destaque-menu:focus,
 .site-map-grid a.destaque-menu:hover,
 .site-map-grid a.destaque-menu:focus {
-  background: var(--gold);
-  color: var(--navy);
+  background: var(--green-dark);
+  color: var(--white);
   text-decoration: none;
-  box-shadow: 0 0 0 4px rgba(215, 38, 61, .3);
+  box-shadow: 0 0 0 4px rgba(35, 130, 90, .3);
 }
 
 @media (max-width: 1050px) {
