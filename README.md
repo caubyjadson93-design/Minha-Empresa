@@ -4,11 +4,11 @@ Site estático e responsivo, em português, feito com HTML, CSS e JavaScript pur
 
 ## Estrutura
 
-- `index.html`: conteúdo, menu inicial com links e descrições de cada área, tutorial, produtos, história, seção Pix após “Minha história” com menu, chave copiável e ajuda, serviços, balanço de 2026 e contato.
+- `index.html`: conteúdo, menu inicial com links e descrições de cada área, tutorial, produtos, história, seção Pix após “Obrigado 2026” com menu, chave copiável e ajuda, serviços, balanço de 2026 e contato.
 - `styles.css`: layout responsivo, paleta vibrante e palavras-chave piscando.
-- `script.js`: menu do celular, ano automático no rodapé e botão para copiar a chave Pix.
+- `script.js`: menu do celular, ano automático no rodapé, botão para copiar a chave Pix, cópia do link da página e abertura da descrição “empresa da minha mãe”.
 - `assets/fotos/`: 11 imagens locais, sem dependências externas.
-- `assets/qr_pix.jpg`: QR do Pix fornecido pelo usuário, exibido somente logo após a seção “Minha história”.
+- `assets/qr_pix.jpg`: QR do Pix fornecido pelo usuário, exibido na seção Pix, depois de “Obrigado 2026” e antes de Contato.
 
 ## Nomes exibidos nos cards
 
