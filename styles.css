@@ -208,7 +208,12 @@ h3 { font-size: 1.2rem; margin-bottom: 8px; }
 .qr-pix-key-value { margin: 4px 0 14px; color: var(--navy); font-size: 1.1rem; font-weight: 800; overflow-wrap: anywhere; }
 .copy-pix-button { padding: 10px 16px; }
 .copy-status { display: block; min-height: 1.5em; margin-top: 10px; color: var(--green-dark); font-weight: 700; }
+.pix-help { margin-top: 18px; text-align: left; }
+.pix-help summary { cursor: pointer; color: var(--navy); font-weight: 700; }
+.pix-help p { margin: 10px 0 0; color: var(--muted); }
 .qr-pix-contribution { margin: 22px 0 0; padding: 18px; background: var(--navy); color: var(--white); border-left: 5px solid var(--yellow); border-radius: 0 12px 12px 0; text-align: left; }
+.qr-pix-contribution h3 { margin: 0 0 10px; color: var(--yellow); }
+.qr-pix-contribution p { margin: 0; }
 
 .services-section { background: var(--white); }
 .services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
