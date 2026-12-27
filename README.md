@@ -1,13 +1,14 @@
 # Protótipo do site
 
-Site estático e responsivo, em português, feito com HTML, CSS e JavaScript puro. O projeto usa as 11 imagens já preparadas em `assets/fotos/`.
+Site estático e responsivo, em português, feito com HTML, CSS e JavaScript puro. O projeto usa as 11 imagens já preparadas em `assets/fotos/` e o QR do Pix fornecido em `assets/qr_pix.jpg`.
 
 ## Estrutura
 
-- `index.html`: conteúdo, menu inicial com links e descrições de cada área, tutorial, produtos, história, serviços, balanço de 2026 e contato.
+- `index.html`: conteúdo, menu inicial com links e descrições de cada área, tutorial, produtos, história, seção Pix após “Minha história”, serviços, balanço de 2026 e contato.
 - `styles.css`: layout responsivo, paleta vibrante e palavras-chave piscando.
-- `script.js`: menu do celular e ano automático no rodapé.
+- `script.js`: menu do celular, ano automático no rodapé e botão para copiar a chave Pix.
 - `assets/fotos/`: 11 imagens locais, sem dependências externas.
+- `assets/qr_pix.jpg`: QR do Pix fornecido pelo usuário, exibido somente logo após a seção “Minha história”.
 
 ## Nomes exibidos nos cards
 
@@ -32,7 +33,7 @@ No celular, o produto e o carro de cada card ficam empilhados, sem misturar os p
 - A seção **2026**, intitulada **Obrigado 2026**, registra mais de 500 vendas em um mês, R$ 8.000 em vendas, o investimento em equipamentos para o novo negócio e o agradecimento, com orações pelas pessoas que ajudam e compram na minha mão no sinal, para realizar os sonhos.
 - Fatos familiares, processos, dívidas e acusações não foram verificados. Não apresente o relato como prova de acusações.
 - Revise e valide a ilustração e a explicação do tutorial do fecho antes da publicação.
-- Contatos atuais: WhatsApp `(38) 99900-5221` e e-mail `caubyjadson93@gmail.com`. Confira antes de publicar.
+- Contatos atuais: WhatsApp `(38) 99900-5221` e e-mail `caubyjadson93@gmail.com`. O e-mail está identificado como chave Pix na seção Pix e pode ser copiado com o botão da página.
 - Não inclua preços, depoimentos ou garantias sem confirmação.
 
 ## Cores e movimento
@@ -51,7 +52,7 @@ Depois acesse `http://localhost:8000`.
 
 ## Arquivos para publicação
 
-Preserve os nomes reais dos arquivos ao enviar para o GitHub. O `index.html`, `styles.css`, `script.js` e `README.md` devem ficar na raiz do repositório. As 11 imagens devem permanecer em `assets/fotos/` com estes nomes:
+Preserve os nomes reais dos arquivos ao enviar para o GitHub. O `index.html`, `styles.css`, `script.js` e `README.md` devem ficar na raiz do repositório. O arquivo `assets/qr_pix.jpg` também deve ser enviado para a pasta `assets/`. As 11 imagens devem permanecer em `assets/fotos/` com estes nomes:
 
 - `bandeira-americana-produto.jpg`
 - `bandeira-americana-carro.jpg`
